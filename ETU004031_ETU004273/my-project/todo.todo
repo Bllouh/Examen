@@ -1,0 +1,19 @@
+TRAVAIL : 
+
+    -Creer les tables : 
+    vehicules , livraison , livreurs , affectations , statut;
+
+        -LIVRAISON :
+            -colis
+            -addresse depart
+            -adresse destination
+            -statut
+
+
+1- Gestion des livraisons
+    -BASE
+        -[] Creer les tables livraison , 
+    
+    -FONCTIONNALITE
+        -ajouter une nouvelle livraison : choisir un colis , ajouter une adrer de depot , ajouter une adresse de livraison` 
+            , voiture ,chauffeur a affecter

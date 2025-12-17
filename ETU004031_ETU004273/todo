@@ -1,0 +1,45 @@
+Partie 1-17 decembre
+
+[ok]base de donnees
+
+    liv_livreurs
+        id nom salaire
+    liv_vehicules
+        id matricule ref(genre camion bleu etc ohatra)
+    liv_affectations(affecte un chauffeur a un vehicule)    
+        id id_livreur id_vehicule daty
+    liv_colis   
+        id nom poids prix
+    liv_livraison
+        id id_colis adresse_depart adresse_destination
+
+Pages :
+    
+AjouterLivraison
+    [ok]base:
+        liv_livreurs
+        liv_vehicules
+        liv_colis
+        liv_affectations
+    fonctions
+        getAllLivreurs
+        getAllVehicules
+        getAllColis
+        affecter
+        sommer cout_revient
+        saveLivrasion:
+            
+
+    design
+        formulaire
+            select : livreurs vehicules colis
+            input :  adresse_depart adresse_destination
+            date
+            Cout de revient(montant)
+                Voiture
+                    input essence autres
+        button Ajouter (affecter, saveLivrasion) 
+
+
+
+        
